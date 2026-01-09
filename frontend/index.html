@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Recipe Sharing Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Creator Info -->
+  <div class="creator-wrapper">
+    <div class="creator-card">
+      <img src="Vaishnavi.jpeg" alt="Creator Photo">
+      <div class="creator-text">
+        <h4>Vaishnavi Vashishth</h4>
+        <p>vaishnavivashishth53@gmail.com</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <h1>🍽️ Recipe Sharing Platform</h1>
+    <p>Share and discover delicious recipes</p>
+  </header>
+
+  <!-- Video Background Form Section -->
+  <section class="video-form-section">
+
+    <!-- Background Video -->
+    <video class="bg-video" autoplay muted loop playsinline>
+      <source src="cooking.mp4" type="video/mp4">
+    </video>
+
+    <!-- Overlay -->
+    <div class="video-overlay"></div>
+
+    <!-- Floating Form -->
+    <div class="form-card">
+      <h2>Add Recipe</h2>
+
+      <label for="title">Name of your recipe:</label>
+      <input id="title" type="text" placeholder="Recipe Title">
+
+      <label for="ingredients">Write down the ingredients:</label>
+      <textarea id="ingredients" placeholder="Ingredients (comma separated)"></textarea>
+
+      <label for="steps">Write down steps one by one:</label>
+      <textarea id="steps" placeholder="Steps"></textarea>
+
+      <!-- PHOTO UPLOAD -->
+      <label>Add a photo (optional)</label>
+      <input type="file" id="photoInput" accept="image/*">
+
+      <img id="photoPreview" style="display:none; width:100%; margin-top:10px; border-radius:10px;">
+
+      <button type="button" onclick="addRecipe()">Submit Recipe</button>
+    </div>
+
+  </section>
+
+  <!-- COMMUNITY RECIPES -->
+  <section style="padding:40px 20px; text-align:center;">
+    <h2 style="color:#ff914d;">🍲 Community Recipes</h2>
+    <div id="recipesContainer" style="max-width:900px; margin:auto;"></div>
+  </section>
+
+  <!-- Quirky Cooking Tips Footer -->
+  <footer class="tips-footer">
+    <h2>🍳 Quick Cooking Tips</h2>
+
+    <div class="tips-container">
+      <div class="tip-card">🧄 Crush garlic with salt for extra flavour</div>
+      <div class="tip-card">🔥 Always preheat your pan before cooking</div>
+      <div class="tip-card">🍋 A little lemon can fix bland food</div>
+      <div class="tip-card">🧂 Season in layers, not all at once</div>
+      <div class="tip-card">🥄 Taste before you serve — always!</div>
+    </div>
+
+    <p class="footer-note">Made with ❤️ for food lovers</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>

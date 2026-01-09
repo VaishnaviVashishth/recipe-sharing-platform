@@ -1,0 +1,224 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #fff3ea;
+  color: #333;
+}
+
+/* Creator Card */
+.creator-wrapper {
+   position: fixed; 
+   top: 14px; 
+   left: 14px; 
+   z-index: 1000; 
+} 
+.creator-card {
+   display: flex; 
+   align-items: center; 
+   gap: 12px; 
+   background: rgba(255,226,201,0.95); 
+   padding: 8px 16px; 
+   border-radius: 40px; 
+   box-shadow: 0 6px 20px rgba(0,0,0,0.25); 
+} 
+.creator-card img {
+   width: 42px; 
+   height: 42px; 
+   border-radius: 50%; 
+   object-fit: cover; 
+} 
+.creator-text h4 {
+   margin: 0; 
+   font-size: 15px; 
+} 
+.creator-text p {
+   margin: 2px 0 0; 
+   font-size: 12px; 
+   opacity: 0.8; 
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #ff914d, #ffb347);
+  color: white;
+  text-align: center;
+  padding: 50px 20px 120px;
+}
+
+/* Video Section */
+.video-form-section {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: -80px;
+  overflow: hidden;
+}
+
+.bg-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(8px);
+  transform: scale(1.1);
+}
+
+.video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+
+/* Form Card */
+.form-card {
+  position: relative;
+  z-index: 2;
+  width: 92%;
+  max-width: 600px;
+  background: rgba(255,255,255,0.96);
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 22px 55px rgba(0,0,0,0.35);
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #ff914d;
+}
+
+label {
+  font-weight: 700;
+  margin-top: 10px;
+  display: block;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 11px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+textarea {
+  min-height: 70px;
+}
+
+/* Photo Upload */
+.photo-placeholder {
+  width: 100%;
+  height: 100px;
+  border: 2px dashed #ff914d;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff914d;
+  font-weight: 600;
+  background: #fff7f1;
+  margin-top: 6px;
+  cursor: pointer;
+}
+
+.photo-placeholder:hover {
+  background: #ffe3cf;
+}
+
+.photo-preview {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 10px;
+  display: none;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff914d, #ff7b2e);
+  border: none;
+  color: white;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+/* ===== Cooking Tips Footer ===== */ 
+.tips-footer {
+   background: linear-gradient(135deg, #f8e7dc, #f8e7dc); 
+   padding: 40px 20px 30px; 
+   text-align: center; 
+   color: rgb(0, 0, 0); 
+} 
+.tips-footer h2 {
+   margin-bottom: 20px; 
+   font-size: 26px; 
+} 
+/* Tips layout */ 
+.tips-container {
+   display: flex; 
+   flex-wrap: wrap; 
+   gap: 14px; 
+   justify-content: center; 
+   max-width: 900px; 
+   margin: auto; 
+}
+ /* Individual tips */ 
+ .tip-card {
+   background: rgba(255,255,255,0.18); 
+   padding: 12px 18px; 
+   border-radius: 30px; 
+   font-size: 14px; 
+   backdrop-filter: blur(4px); 
+   box-shadow: 0 6px 18px rgba(0,0,0,0.2); 
+   transition: transform 0.2s; 
+} .tip-card:hover {
+   transform: scale(1.05) rotate(-1deg); 
+} 
+/* Footer note */ 
+.footer-note {
+   margin-top: 25px; 
+   font-size: 13px; 
+   opacity: 0.85; 
+}
+.recipes-section {
+  padding: 60px 20px;
+  background: #fff6ee;
+  text-align: center;
+}
+
+.recipes-title {
+  font-size: 28px;
+  color: #ff7a18;
+  margin-bottom: 20px;
+}
+
+.recipes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.recipe-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.recipe-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 10px 0;
+}
